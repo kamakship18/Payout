@@ -2,8 +2,6 @@
 
 A backend for merchant payouts: **ledger-based balances in paise**, **row-level locking**, **idempotent creates**, and **Celery** processing with a **stale-processing sweep** and retries.
 
-**Design doc:** [docs/PAYOUT_ENGINE_MASTER_PLAN.md](docs/PAYOUT_ENGINE_MASTER_PLAN.md)
-
 ## What you need locally
 
 | Service | Role |
